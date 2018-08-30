@@ -14,27 +14,29 @@ Let's start by showing some screenshots of the old UI so we can compare it with 
 
 [[/images/old-ui-allowed-services.png]]
 
-## Proposals
+## Proposal #1
 
-In firewalld, zones are a core concept. There is a set of predefined zones but, unlike
-SuSEFirewall2, firewalld allows the user to define custom zones. And, like SuSEFirewall2, you can
-define a set of allowed services, ports, custom rules, etc. for each zone.
+In firewalld, zones are a core concept. By default, there is a set of predefined zones
+(public, dmz, trustetd, etc.) but, unlike SuSEFirewall2, it is allowed to define custom ones.
+Most of the configuration stuff (open services, ports, custom rules, etc.) are defined in a per-zone
+basis. And, like SuSEFirewall2, each network interface can be associated to a zone.
 
-### Proposal #1
+Additionally, there are other generic configuration items, like IP sets that are not bound to a
+specific zone.
 
-The entry point of this proposal are the zones. The menu contains an option
-(`Zones`) that will present a list of zones (similar to the devices list in the partitioner).
-Every zone will be listed in the menu.
+With these concepts in mind, we are proposing a user interface similar to the one below:
 
 [[/images/proposal-1-zone-view.png]]
 
-When the user clicks on a given `zone`, a set of tabs with the zone related options (*Services*,
-*Ports*, etc.) will be presented.
+* *Interfaces*: List of interfaces allowing the user to bound them to a given zone.
+  We might consider removing this list and allowing the user to associate interfaces and
+  zones in the next item (1 zone can contain many interfaces).
+* *Zones*: List of zones allowing the user to add/remove them. Under this item the user can
+  find one menu entry per each zone (we could limit them to show only 'active' zones). See the
+  next item.
+* *Zone Configuration*: It will offer all configuration items for a given zone organized in a
+  set of tabs. Please, do not pay attention to the tabs content as it is not defined at all yet.
+* *Logging Level*: It will allow the user to set the logging level (analogous to the old one).
 
-### Proposal #2
-
-In this approach, the entry points are the configuration items (*services*, *ports*, etc.). All
-these items are included in the menu and the zones are listed below.
-
-[[/images/proposal-2-overview.png]]
-
+Additionally, we could add other options like *IP sets* or *Services* (to define new services that
+can be later associated to a given zone) in the future if wanted.
