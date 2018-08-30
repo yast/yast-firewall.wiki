@@ -15,7 +15,7 @@ Let's start by showing some screenshots of the old UI so we can compare it with 
 
 [[/images/old-ui-interfaces.png]]
 
-[[//images/old-ui-broadcast.png]]
+[[/images/old-ui-broadcast.png]]
 
 ## Proposal
 
