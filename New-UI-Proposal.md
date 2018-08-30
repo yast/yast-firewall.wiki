@@ -33,6 +33,9 @@ With these concepts in mind, we are proposing a user interface similar to the on
 
 [[/images/proposal-zone-view-01.png]]
 
+The idea is to leverage the concept of *zone*, making clear which parts of the configuration are
+associated to them and which part is general stuff.
+
 * *Interfaces*: List of interfaces allowing the user to bound them to a given zone.
   We might consider removing this list and allowing the user to associate interfaces and
   zones in the next item (1 zone can contain many interfaces).
