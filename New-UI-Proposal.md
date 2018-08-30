@@ -9,9 +9,13 @@ The idea behind this document is to serve as starting point to discuss on the ne
 
 ## The Old UI
 
-Let's start by showing some screenshots of the old UI so we can compare it with the proposals.
+Let's start by showing some screenshots of the old UI so we can compare it with the new one.
 
 [[/images/old-ui-allowed-services.png]]
+
+[[/images/old-ui-interfaces.png]]
+
+[[//images/old-ui-broadcast.png]]
 
 ## Proposal
 
