@@ -39,5 +39,5 @@ With these concepts in mind, we are proposing a user interface similar to the on
   set of tabs. Please, do not pay attention to the tabs content as it is not defined at all yet.
 * *Logging Level*: It will allow the user to set the logging level (analogous to the old one).
 
-Additionally, we could add other options like *IP sets* or *Services* (to define new services that
-can be later associated to a given zone) in the future if wanted.
+In the future, we could add other menu entries regarding stuff which is not defined within a single
+zone, like *IP sets* or *Services* (they can be defined to be later associated to zones).
