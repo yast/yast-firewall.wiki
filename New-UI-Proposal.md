@@ -5,8 +5,7 @@ openSUSE Leap 15.0 and SLE 15. Although YaST supports Firewalld under the hood, 
 GUI to configure it (the upstream `firewall-config` tool is used instead) so we are on the process
 of defining a new one.
 
-The idea behind this document is to show some UI alternatives in order to discuss and select the
-best one.
+The idea behind this document is to serve as starting point to discuss on the new UI.
 
 ## The Old UI
 
@@ -14,7 +13,9 @@ Let's start by showing some screenshots of the old UI so we can compare it with 
 
 [[/images/old-ui-allowed-services.png]]
 
-## Proposal #1
+## Proposal
+
+### General Organization
 
 In firewalld, zones are a core concept. By default, there is a set of predefined zones
 (public, dmz, trustetd, etc.) but, unlike SuSEFirewall2, it is allowed to define custom ones.
@@ -26,7 +27,7 @@ specific zone.
 
 With these concepts in mind, we are proposing a user interface similar to the one below:
 
-[[/images/proposal-1-zone-view.png]]
+[[/images/proposal-zone-view-01.png]]
 
 * *Interfaces*: List of interfaces allowing the user to bound them to a given zone.
   We might consider removing this list and allowing the user to associate interfaces and
