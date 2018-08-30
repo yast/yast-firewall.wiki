@@ -43,7 +43,7 @@ associated to them and which part is general stuff.
   find one menu entry per each zone (we could limit them to show only 'active' zones). See the
   next item.
 * *Zone Configuration*: It will offer all configuration items for a given zone organized in a
-  set of tabs. Please, do not pay attention to the tabs content as it is not defined at all yet.
+  set of tabs. **Please, ignore the tabs content as it is not defined at all yet.**
 * *Logging Level*: It will allow the user to set the logging level (analogous to the old one).
 
 In the future, we could add other menu entries regarding stuff which is not defined within a single
