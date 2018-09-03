@@ -1,5 +1,3 @@
-# New UI Proposal
-
 [Firewalld](https://firewalld.org) replaced SuSEFirewall2 as the default firewall solution in
 openSUSE Leap 15.0 and SLE 15. Although YaST supports Firewalld under the hood, nowadays there is no
 GUI to configure it (the upstream `firewall-config` tool is used instead) so we are on the process
@@ -17,9 +15,7 @@ Let's start by showing some screenshots of the old UI so we can compare it with 
 
 [[/images/old-ui-broadcast.png]]
 
-## Proposal
-
-### General Organization
+## General Organization
 
 In firewalld, zones are a core concept. By default, there is a set of predefined zones
 (public, dmz, trustetd, etc.) but, unlike SuSEFirewall2, it is allowed to define custom ones.
@@ -49,7 +45,7 @@ associated to them and which part is general stuff.
 In the future, we could add other menu entries regarding stuff which is not defined within a single
 zone, like *IP sets* or *Services* (they can be defined to be later associated to zones).
 
-### Allowed Services
+## Allowed Services
 
 The user can specify a set of services to be allowed in a given zone using the `Services` tab.
 Basically, there is a quite long list of known services and the user can select any number of them.
@@ -58,14 +54,14 @@ We are proposing four different interfaces (but we are still open to new ideas).
 Please, do not pay too much attention to elements alignment and that stuff. They will be improved in
 the final version.
 
-##### Multi select list
+#### Multi select list
 
 All services are listed, and the user just "mark" the one she/he wants to open.  The downside is
 that the list is quite long and te user cannot see easily which services are open.
 
 [[/images/proposal-zone-view-01.png]]
 
-##### Two lists (horizontal)
+#### Two lists (horizontal)
 
 Two lists, side by side:
 
@@ -74,13 +70,13 @@ Two lists, side by side:
 If we wanted to add the service description (instead of the short name) we might get out of space in
 80x25. But we could use the short names on low resolutions.
 
-##### Two lists (vertical)
+#### Two lists (vertical)
 
 If we want to add service descriptions, we might consider putting the lists one on top of the other.
 
 [[/images/allowed-services-vertical.png]]
 
-##### The old interface
+#### The old interface
 
 Other option might be the old interface:
 
@@ -88,19 +84,19 @@ Other option might be the old interface:
 
 The downside is that the list is quite long and the selector might have a lot of options.
 
-#### Allowed Ports
+### Allowed Ports
 
 Apart from adding a set of allowed services to a zone, a user can add a set of ports specifying
 the number and the protocol. We are proposing two different options:
 
-##### The old interface
+#### The old interface
 
 It is composed by just a set of text fields (one for each know protocol) where the user can add the
 list of port numbers.
 
 [[/images/allowed-ports-old-style.png]]
 
-##### List-based interface
+#### List-based interface
 
 Similar to the old interface for allowed services.
 
