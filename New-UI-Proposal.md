@@ -74,7 +74,7 @@ Two lists, side by side:
 If we wanted to add the service description (instead of the short name) we might get out of space in
 80x25. But we could use the short names on low resolutions.
 
-##### Tow lists (vertical)
+##### Two lists (vertical)
 
 If we want to add service descriptions, we might consider putting the lists one on top of the other.
 
@@ -87,3 +87,21 @@ Other option might be the old interface:
 [[/images/allowed-services-old-style.png]]
 
 The downside is that the list is quite long and the selector might have a lot of options.
+
+#### Allowed Ports
+
+Apart from adding a set of allowed services to a zone, a user can add a set of ports specifying
+the number and the protocol. We are proposing two different options:
+
+##### The old interface
+
+It is composed by just a set of text fields (one for each know protocol) where the user can add the
+list of port numbers.
+
+[[/images/allowed-ports-old-style.png]]
+
+##### List-based interface
+
+Similar to the old interface for allowed services.
+
+[[/images/allowed-ports-table.png]]
