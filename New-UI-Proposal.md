@@ -55,19 +55,35 @@ The user can specify a set of services to be allowed in a given zone using the `
 Basically, there is a quite long list of known services and the user can select any number of them.
 We are proposing four different interfaces (but we are still open to new ideas).
 
-A multi select list:
+Please, do not pay too much attention to elements alignment and that stuff. They will be improved in
+the final version.
+
+##### Multi select list
+
+All services are listed, and the user just "mark" the one she/he wants to open.  The downside is
+that the list is quite long and te user cannot see easily which services are open.
 
 [[/images/proposal-zone-view-01.png]]
+
+##### Two lists (side by side)
 
 Two lists, side by side:
 
 [[/images/allowed-services.png]]
 
+If we wanted to add the service description (instead of the short name) we might get out of space in
+80x25. But we could use the short names on low resolutions.
+
+##### Tow lists (vertical)
+
 If we want to add service descriptions, we might consider putting the lists one on top of the other.
 
 [[/images/allowed-services-top-down.png]]
 
-Or just the old interface style:
+##### The old interface
+
+Other option might be the old interface:
 
 [[/images/allowed-services-old-style.png]]
 
+The downside is that the list is quite long and the selector might have a lot of options.
