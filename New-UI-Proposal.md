@@ -48,3 +48,26 @@ associated to them and which part is general stuff.
 
 In the future, we could add other menu entries regarding stuff which is not defined within a single
 zone, like *IP sets* or *Services* (they can be defined to be later associated to zones).
+
+### Allowed Services
+
+The user can specify a set of services to be allowed in a given zone using the `Services` tab.
+Basically, there is a quite long list of known services and the user can select any number of them.
+We are proposing four different interfaces (but we are still open to new ideas).
+
+A multi select list:
+
+[[/images/proposal-zone-view-01.png]]
+
+Two lists, side by side:
+
+[[/images/allowed-services.png]]
+
+If we want to add service descriptions, we might consider putting the lists one on top of the other.
+
+[[/images/allowed-services-top-down.png]]
+
+Or just the old interface style:
+
+[[/images/allowed-services-old-style.png]]
+
