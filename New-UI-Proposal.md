@@ -65,11 +65,11 @@ that the list is quite long and te user cannot see easily which services are ope
 
 [[/images/proposal-zone-view-01.png]]
 
-##### Two lists (side by side)
+##### Two lists (horizontal)
 
 Two lists, side by side:
 
-[[/images/allowed-services.png]]
+[[/images/allowed-services-horizontal.png]]
 
 If we wanted to add the service description (instead of the short name) we might get out of space in
 80x25. But we could use the short names on low resolutions.
@@ -78,7 +78,7 @@ If we wanted to add the service description (instead of the short name) we might
 
 If we want to add service descriptions, we might consider putting the lists one on top of the other.
 
-[[/images/allowed-services-top-down.png]]
+[[/images/allowed-services-vertical.png]]
 
 ##### The old interface
 
